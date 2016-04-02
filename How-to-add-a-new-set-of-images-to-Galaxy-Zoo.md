@@ -29,8 +29,12 @@ A checklist of steps to take when adding new subjects to Galaxy Zoo (on Ouroboro
 - [ ] Add any new paragraphs or elements to app/views/story.eco so they appear.
 - [ ] Alert translators that new text is available. Strongly suggest re-using code wherever possible so they don't have to repeat work. Changes in the workflow and help text are typically the most important.
 
-## Launch
+## Communication
 - [ ] Alert the GZ moderators (Els, Julianne, Christine / ElisabethB, Capella05, Budgieye) that the new images will be posted. Give them details on why the images are new (so they can answer questions) and advance notice of at least a couple of days. 
+- [ ] Alert Murray Cumming (@murraycu), who is the developer and maintainer of the GZ Android app. He needs some advance notice so that the app will work with any new subject sets and/or workflows.
+- [ ] Send a short email to the GZ science team.
+
+## Launch
 - [ ] _(dev)_: retire any active images, if necessary
 - [ ] _(dev)_: activate the new images 
 - [ ] Write a post on Talk about the new images
