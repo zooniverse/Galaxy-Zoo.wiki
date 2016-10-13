@@ -4,10 +4,18 @@ A checklist of steps to take when adding new subjects to Galaxy Zoo (on Ouroboro
 - [ ] Select the new images of galaxies that will be input into the system.
 - [ ] Decide on the color balance and scaling for the new images. Beta test on scientists (and volunteers if necessary).
 - [ ] Create 424x424 JPG or PNG color composite images (`standard`) from the FITS files. Here's one [example code](https://github.com/willettk/decals/blob/master/python/dstn_rgb.py).
-- [ ] Create `inverted` and `thumbnail` versions for each `standard`. Both can be batch-scripted with ImageMagick using the `-negate` flag (for black/white inversion) and `-thumnbail` (set the size at 150x150).
+- [ ] Create `inverted` and `thumbnail` versions for each `standard`. Both can be batch-scripted with ImageMagick using the `-negate` flag (for black/white inversion) and `-thumbnail` (set the size at 150x150).
 
 ## Making the metadata
 - [ ] Make the data *manifest* - this is a flat file with the metadata that will be associated with each GZ subject. Important for making sure the classifications can be matched to the astronomical objects, and for displaying information about the subject in Talk, Examine, and Navigator.
+
+## Workflow
+
+- [ ] If there is a new workflow/decision tree being used, create a new Coffeescript file to be put in `app/lib/`. Examples of existing decision trees are already present and can be used as templates. 
+- [ ] Help text for the workflow also needs to be added to `app/lib/en.coffee`. 
+- [ ] Select 1-4 examples of every possible morphological category in the workflow for display in the "Help" section. Critical that they come from the actual survey being classified, if possible. Can either be done relying on classifications of a smaller subset or (more usually) having someone manually go through images until they find examples of all the categories. 
+- [ ] Add example images to `public/images/examples`. They can be named whatever they want, but the most consistent format for filenames is `survey-taskno_a-ansno-exampleno.jpg` (eg, `sloan-0_a-0_0.jpg`). Double check whether tasks and responses are zero-indexed or one-indexed.
+- [ ] Add the list of help images to `css/common.styl`. 
 
 ## Uploading
 - [ ] _(dev)_: Put all three directories with the images on AWS.
