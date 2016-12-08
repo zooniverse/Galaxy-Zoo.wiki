@@ -22,6 +22,7 @@ A checklist of steps to take when adding new subjects to Galaxy Zoo (on Ouroboro
 - [ ] _(dev)_: Put the raw FITS images (with separate bands) on AWS for access in Examine and the FITS viewer.
 - [ ] _(dev)_: Ingest images into Ouroboros as subjects.
 - [ ] Add the group `id` and `workflowId` to https://github.com/zooniverse/Galaxy-Zoo/blob/master/app/lib/config.coffee
+- [ ] Update https://github.com/zooniverse/Galaxy-Zoo/blob/master/app/models/subject.coffee to draw images from the new survey
 
 ## Testing
 - [ ] Have at least some of the images loaded into staging for Ouroboros for testing.
