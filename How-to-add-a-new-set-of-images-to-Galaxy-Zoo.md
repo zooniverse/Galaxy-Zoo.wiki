@@ -3,7 +3,9 @@ A checklist of steps to take when adding new subjects to Galaxy Zoo (on Ouroboro
 ## Making the images
 - [ ] Select the new images of galaxies that will be input into the system.
 - [ ] Decide on the color balance and scaling for the new images. Beta test on scientists (and volunteers if necessary).
-- [ ] Create 424x424 JPG or PNG color composite images (`standard`) from the FITS files. Here's one [example code](https://github.com/willettk/decals/blob/master/python/dstn_rgb.py).
+- [ ] Create 424x424 JPG or PNG color composite images (`standard`) from the FITS files. Here are a couple of example codes:
+1. [DECaLS-focussed cutout code](https://github.com/willettk/decals/blob/master/python/dstn_rgb.py).
+2. [Generic SDSS cutouts](https://github.com/eddedmondson/sdss_fits_cutout).
 - [ ] Create `inverted` and `thumbnail` versions for each `standard`. Both can be batch-scripted with ImageMagick using the `-negate` flag (for black/white inversion) and `-thumbnail` (set the size at 150x150).
 
 ## Making the metadata
